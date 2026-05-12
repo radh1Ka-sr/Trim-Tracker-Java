@@ -18,17 +18,14 @@ Trim Tracker is built using modern web technologies for both the front-end and b
 ## Frontend:
 **ReactJS** (for building a responsive, interactive UI)
 ## Backend:
-**NodeJS with ExpressJS** (for building a scalable and efficient REST API)
-**MongoDB** (as the database for storing user and appointment data)
+**Java with SpringBoot** (for building a scalable and efficient REST API)
+**Postgre SQL** (as the database for storing user and appointment data)
 ## Authentication:
 **JWT** (for secure, stateless authentication)
 Bcrypt.js (for hashing and securing passwords)
 ## API Testing:
 **Postman** (for testing REST APIs and ensuring reliability)
-Installation
-Prerequisites:
-Node.js (>=14.x)
-MongoDB (local or cloud)
+
 
 # User Dashboard
 
@@ -45,51 +42,6 @@ MongoDB (local or cloud)
 
 ![Screenshot 2024-10-05 194907](https://github.com/user-attachments/assets/888f509b-5bd9-4e4e-97e9-fafd2dc260e3)
 
-
-
-## Setup
-
-### 1. Clone the repository:
-
-```bash
-git clone https://github.com/Iampratik2003/Trim-Tracker.git
-```
-
-### 2. Navigate to the project directory:
-
-```bash
-cd Trim-Tracker
-```
-
-### 3. Install dependencies for both the frontend and backend:
-
-```bash
-npm install
-```
-
-### 4. Set up environment variables for JWT secret and MongoDB URI:
-Create a .env file in the root directory with the following contents:
-
-```bash
-MONGO_URI=your_mongodb_uri
-JWT_SECRET=your_jwt_secret
-```
-
-### 5. Start the server:
-
-```bash
-npm run start
-```
-
-## Usage
-Customers: Sign up or log in to book appointments at your preferred salon.
-Salon Owners: Manage your salon's profile, services, and appointments through the owner dashboard.
-
-## API Documentation
-For detailed API endpoints and usage, you can refer to the Postman collection included in the repository.
-
-## Contributing
-If you'd like to contribute to Trim Tracker, please fork the repository and use a feature branch. Pull requests are welcome.
 
 
 
